@@ -1,0 +1,7 @@
+latitude: 49.89994721195767
+longitude: 8.900425451456298
+agriculture
+
+latitude: 49.899969605545834
+longitude: 8.900077854197056
+terrain
